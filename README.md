@@ -1,79 +1,139 @@
 # Advent of Code – Kotlin Solutions
 
-Detta projekt innehåller lösningar på tre uppgifter från **Advent of Code 2020**.  
-Syftet med uppgiften var att träna problemlösning och funktionell programmering i **Kotlin**.
+## Overview
 
-Programmet körs som en enkel konsolapplikation och läser input-data från textfiler.
+This project contains solutions to three challenges from **Advent of Code 2020**. The primary goal was to practice problem-solving, functional programming concepts, and Kotlin fundamentals by implementing efficient algorithms for different programming challenges.
+
+The application is a simple console program that reads input data from text files located in the project's resources directory.
 
 ---
 
-## Tekniker
+## Features
+
+- Solutions for multiple Advent of Code 2020 challenges
+- Console-based Kotlin application
+- Reads puzzle input from resource files
+- Functional programming approach
+- File I/O operations
+- Clean and modular project structure
+
+---
+
+## Tech Stack
 
 - Kotlin
 - Gradle
 - IntelliJ IDEA
 - File I/O
-- Grundläggande algoritmer och datastrukturer
+- Functional Programming
+- Basic Algorithms and Data Structures
 
 ---
 
-## Projektstruktur
+## Project Structure
 
-Projektet är uppdelat enligt följande:
-
-- **Main.kt** – Applikationens startpunkt och terminalutskrift
-- **Day01.kt** – Lösning för Advent of Code Day 1
-- **Day02.kt** – Lösning för Advent of Code Day 2
-- **Day06.kt** – Lösning för Advent of Code Day 6
-
-Input-data läses från textfiler i `src/main/resources`.
+```text
+src
+├── main
+│   ├── kotlin
+│   │   ├── Main.kt
+│   │   ├── Day01.kt
+│   │   ├── Day02.kt
+│   │   └── Day06.kt
+│   └── resources
+│       ├── day01.txt
+│       ├── day02.txt
+│       └── day06.txt
+```
 
 ---
 
-## Uppgifter
+## Challenges
 
 ### Day 1 – Report Repair
 
-Programmet letar efter tal i input-filen som tillsammans ger summan **2020**.
+The program searches for numbers in the input file whose sum equals **2020**.
 
-- **Part A** – hittar två tal vars summa är 2020 och returnerar deras produkt.
-- **Part B** – hittar tre tal vars summa är 2020 och returnerar deras produkt.
+- **Part A** – Finds two numbers that sum to 2020 and returns their product.
+- **Part B** – Finds three numbers that sum to 2020 and returns their product.
 
 ---
 
 ### Day 2 – Password Philosophy
 
-Varje rad innehåller en lösenordspolicy och ett lösenord.
+Each input line contains a password policy and a password.
 
-- **Part A** – kontrollerar om en bokstav förekommer inom ett visst intervall i lösenordet.
-- **Part B** – kontrollerar om bokstaven finns på exakt en av två positioner i lösenordet.
+- **Part A** – Verifies whether a character appears within a specified range in the password.
+- **Part B** – Verifies whether the character appears in exactly one of two specified positions.
 
-Programmet räknar hur många lösenord som är giltiga.
+The application counts the number of valid passwords.
 
 ---
 
 ### Day 6 – Custom Customs
 
-Input-data består av grupper av personer och deras svar på frågor (a–z).
+The input consists of groups of people and their answers to questions (`a-z`).
 
-- **Part A** – räknar frågor där **någon i gruppen** svarade "yes".
-- **Part B** – räknar frågor där **alla i gruppen** svarade "yes".
+- **Part A** – Counts questions where **at least one person** answered "yes".
+- **Part B** – Counts questions where **everyone in the group** answered "yes".
 
-Resultatet summeras för alla grupper.
+The results are summed across all groups.
 
 ---
 
-<h2 align="center">Exekvering av applikationen</h2>
+## Getting Started
+
+### Requirements
+
+- JDK 17 or later
+- Gradle
+
+### Run
+
+```bash
+./gradlew run
+```
+
+Or execute the application directly from IntelliJ IDEA.
+
+---
+
+## Learning Objectives
+
+This project was created to practice:
+
+- Kotlin fundamentals
+- Functional programming
+- Problem solving
+- File I/O
+- Algorithm implementation
+- Basic data structures
+- Working with Gradle projects
+
+---
+
+## Application Output
 
 <p align="center">
-  <img src="docs/console_output_aoc_kotlin.png" alt="Konsolutskrift från Advent of Code Kotlin-programmet">
+  <img src="docs/console_output_aoc_kotlin.png" alt="Advent of Code Kotlin Console Output">
   <br>
-  <em>Exempel på konsolutskrift när programmet körs och beräknar resultaten.</em>
+  <em>Example of the console output produced when the application executes the Advent of Code challenges.</em>
 </p>
 
 ---
 
-## Källa
+## Source
 
-Problemen är hämtade från Advent of Code 2020  
+The programming challenges are from **Advent of Code 2020**.
+
 https://adventofcode.com/2020
+
+---
+
+## Contact
+
+**Igor Gomes**  
+DevOps Engineer | Java Developer
+
+**Email:** [igor.gomes.u@gmail.com](mailto:igor.gomes.u@gmail.com)  
+**LinkedIn:** [Igor Gomes](https://www.linkedin.com/in/igor-gomes-5b6184290)

@@ -50,6 +50,10 @@ bin/
 ### Mac OS ###
 .DS_Store
 
+### Windows ###
+Thumbs.db
+Desktop.ini
+
 # Gradle cache
 .gradle/
 
